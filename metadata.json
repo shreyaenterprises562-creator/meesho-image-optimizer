@@ -1,0 +1,7 @@
+{
+  "name": "Meesho Image Optimizer Pro",
+  "description": "An expert e-commerce tool designed to generate Meesho-optimized product variants with background removal, perfect centering, and catalog-ready borders and backgrounds.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
